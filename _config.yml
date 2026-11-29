@@ -1,6 +1,6 @@
 title: My Website
 description: Portfolio and projects of Your Name
-remote_theme: pages-themes/al-folio
+remote_theme: alshedivat/al-folio
 
 # Enable GitHub Pages plugin
 plugins:
